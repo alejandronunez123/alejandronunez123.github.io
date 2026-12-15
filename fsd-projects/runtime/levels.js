@@ -1,5 +1,8 @@
 // === LEVELS DEFINITIONS ===
 // TODOs 7, 11, and 12 will require changes to this section
+let currentLevelIndex = 0;
+let currentLevel;
+
 const LEVELS = [
   {
     name: "Level 1",
@@ -85,3 +88,5 @@ const LEVELS = [
     ],
   },
 ];
+
+currentLevel = LEVELS[currentLevelIndex];

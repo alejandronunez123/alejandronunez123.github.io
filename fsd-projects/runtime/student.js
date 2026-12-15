@@ -94,10 +94,10 @@ function handleHallebotGenericCollisions() {
 function triggerLevelTransition() {
   // TODO 10: Transition to the next level or show win screen
   currentLevelIndex += 1;
-  currentLevel = levels[currentLevelIndex];
+  currentLevel = LEVELS[currentLevelIndex];
   gameObjects = [];
 
-  if (currentLevelIndex >= levels.length) {
+  if (currentLevelIndex >= LEVELS.length) {
     player.winConditionMet = true;
   }
 }
